@@ -3,12 +3,13 @@
 
 ---
 
-## Status: NON-CANONICAL (DEVELOPMENT ONLY)
+## Status: Canonical — Governance Lock Active
 
-Canonical source:
-https://github.com/Hollow-house-institute/HHI_GOV_01
+HHI_GOV_01 is the canonical execution-time governance standard of Hollow House Institute, downstream of the Hollow_House_Standards_Library terminology layer.
 
-Not valid for audit, licensing, or enforcement.
+Canonical source: https://github.com/Hollow-house-institute/HHI_GOV_01
+
+Canonical status establishes authority within the HHI stack. It does not by itself create audit, licensing, certification, endorsement, or enforcement rights, which require a separate written agreement.
 
 ---
 
