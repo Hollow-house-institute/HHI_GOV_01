@@ -6,4 +6,4 @@ Start at the front door: https://github.com/Hollow-house-institute/Governance_In
 
 Questions, audit requests, and pilot interest: open a GitHub Issue in this repo. Security or harm report: open an issue titled Witness Report, do not post private data, credentials, or personal records.
 
-Human authority is final authority. Draft / sandbox status unless observed proof is stated plain. Not certification.
+Human authority is final authority. Sandbox tested only. Not certified. No clients yet.

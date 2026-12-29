@@ -7,7 +7,7 @@ You may:
 You may not:
 - Alter scores
 - Interpret governance doctrine
-- Communicate certification status
+- Represent a readiness assessment as certification
 
 All outputs reviewed by HHI.
 

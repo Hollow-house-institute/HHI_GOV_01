@@ -12,7 +12,7 @@ https://github.com/Hollow-house-institute/HHI_GOV_01/blob/main/SYSTEM_MAP.md
 License Authority:
 
 DOI:
-https://doi.org/10.5281/zenodo.1876466
+https://doi.org/10.5281/zenodo.20513185
 
 ORCID:
 https://orcid.org/0009-0009-4806-1949

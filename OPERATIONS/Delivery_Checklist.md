@@ -6,7 +6,7 @@
 - Scorecard completed
 - Report generated
 - Invoice issued
-- Certification (if applicable) granted
+- Readiness assessment (if applicable) recorded; HHI does not issue accredited certification
 
 https://github.com/Hollow-house-institute
 https://github.com/amypbui

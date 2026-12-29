@@ -92,3 +92,4 @@
 {"event":"AUTO_GOVERNANCE_LOG","timestamp":"2026-05-23T01:00:57Z"}
 {"event":"AUTO_GOVERNANCE_LOG","timestamp":"2026-06-02T16:04:36Z"}
 {"event":"AUTO_GOVERNANCE_LOG","timestamp":"2026-06-02T16:05:12Z"}
+{"event":"DOI_CORRECTION","actor":"system","decision_boundary":"DOI_LAYER","action":"CORRECT_DEAD_DOI","outcome":"RECORDED","incorrect_doi":"10.5281/zenodo.1876466","correct_doi":"10.5281/zenodo.20513185","reason":"DOI handle 10.5281/zenodo.1876466 does not resolve; DataCite identifies 10.5281/zenodo.20513185 as Execution-Time Governance Audit Proof for this repository","timestamp":"2026-12-29T17:30:00Z"}

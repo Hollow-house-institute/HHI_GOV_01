@@ -2,7 +2,7 @@
 
 Includes:
 - Governance Audit
-- Certification
+- Governance Readiness Assessment (non-certifying; HHI does not issue accredited certification and is not an accredited certification body)
 - 12 months governance CI
 - One remediation review
 
