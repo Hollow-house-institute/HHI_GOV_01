@@ -7,7 +7,7 @@ Delegatable:
 
 Non-delegatable:
 - Final score approval
-- Certification decision
+- Readiness assessment decision (HHI does not issue accredited certification)
 - License enforcement
 
 https://github.com/Hollow-house-institute

@@ -6,7 +6,8 @@ authors:
   - family-names: "Bui"
     given-names: "Amy Pierce"
     orcid: "https://orcid.org/0009-0009-4806-1949"
-license: "MIT"
+# LICENSE.md is a custom public-standard license.
+license-url: "https://github.com/Hollow-house-institute/HHI_GOV_01/blob/main/LICENSE.md"
 repository-code: "https://github.com/Hollow-house-institute/HHI_GOV_01"
 keywords:
   - governance

@@ -21,11 +21,13 @@
 - 2–4 week engagement
 - Price: from $7,500
 
-## 4. Governance Certification
-- Score ≥ 8 required
-- Valid 12 months
-- Certification badge usage
+## 4. Governance Readiness Assessment
+- Score ≥ 8 required for a readiness finding
+- Assessment window: 12 months
+- Non-certifying assessment only
 - Price: bundled with audit or standalone
+
+Hollow House Institute does not issue accredited certification and is not an accredited certification body. A Governance Readiness Assessment is an HHI review against HHI_GOV_01. It is not a certification, accreditation, or endorsement.
 
 ## 5. Governance CI Service
 - Continuous enforcement

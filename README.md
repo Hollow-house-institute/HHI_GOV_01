@@ -4,8 +4,8 @@
 > **One job:** Execution-time governance standard: decision boundaries, stop authority, telemetry.
 > **Scope:** canonical architecture only in Governance_Infrastructure_Layer; canonical standards only in Hollow_House_Standards_Library; this repo is scoped to its one job below.
 > **Author:** Amy Pierce Bui (Tokyo), behavioral data architect.
-> **Status:** Draft / sandbox evidence unless this repo states observed proof plain. Not certification, not production enforcement claim.
-> **Support:** See SUPPORT.md or GitHub Issues in this repo. **Citation:** See CITATION.cff where present. **License:** See LICENSE where present; otherwise all rights reserved pending Tokyo's license pick.
+> **Status (as of Dec 29, 2026):** Sandbox tested only. Not certified. No clients yet.
+> **Support:** See SUPPORT.md or GitHub Issues in this repo. **Citation:** See CITATION.cff where present. **License:** See [LICENSE.md](LICENSE.md).
 
 > Part of Hollow House Institute governance infrastructure. Start at the front door: https://github.com/Hollow-house-institute/Governance_Infrastructure_Layer — this repo's one job: governance standard. How humans get back control of AI: https://github.com/Hollow-house-institute/Governance_Infrastructure_Layer/blob/main/HOW_TO_GET_CONTROL_OF_AI.md
 
@@ -14,9 +14,9 @@
 
 ---
 
-## Status: Canonical — Governance Lock Active
+## Status: Sandbox tested only. Not certified. No clients yet.
 
-HHI_GOV_01 is the canonical execution-time governance standard of Hollow House Institute, downstream of the Hollow_House_Standards_Library terminology layer.
+HHI_GOV_01 is Hollow House Institute’s internal execution-time governance standard, downstream of the Hollow_House_Standards_Library terminology layer. “Canonical” is an internal HHI designation.
 
 Canonical source: https://github.com/Hollow-house-institute/HHI_GOV_01
 
@@ -109,14 +109,24 @@ This is **authority infrastructure**.
 
 ## License
 
-This repository is governed by the Hollow House Institute Master License.  
-Commercial, advisory, audit, or derivative use requires a paid license.
+This repository is licensed under [LICENSE.md](LICENSE.md).
 
-See `/LICENSE`.
+In short, LICENSE.md permits anyone to read, reference, cite, and implement
+HHI-GOV-01 internally for governance, compliance, research, or educational
+purposes, free of charge. It does not permit claiming certification, approval,
+endorsement, or verification by Hollow House Institute, representing conformance
+as assessed by Hollow House Institute without a separate written agreement,
+repackaging or reselling the standard, or using the HHI name to imply
+sponsorship or endorsement.
+
+The folder `LICENSE/` contains only `Governance_License_Crosswalk.md`, which is
+an explanatory note, not the license.
 
 ---
 
-© Hollow House Institute## What This Standard Is
+© Hollow House Institute
+
+## What This Standard Is
 
 - A normative governance specification
 - A definition of minimum enforceable requirements for AI governance
@@ -230,16 +240,30 @@ SYSTEM MAP:
 https://github.com/Hollow-house-institute/HHI_GOV_01/blob/main/SYSTEM_MAP.md  
 
 Primary DOI (Execution-Time Governance):  
-https://doi.org/10.5281/zenodo.1876466  
+https://doi.org/10.5281/zenodo.20513185  
 
 Upstream DOI (Terminology Authority):  
-https://doi.org/10.5281/zenodo.1876466  
+https://doi.org/10.5281/zenodo.20044740  
 
 ORCID:  
 https://orcid.org/0009-0009-4806-1949  
 
 Glossary Version: v1.3.0
 <!-- HHI_AUTHORITY_BLOCK_END -->
+
+## DOI table
+
+A DOI records authorship and date. It is not peer review, independent validation, or certification.
+
+The identifier `10.5281/zenodo.1876466` does not resolve (DOI handle API 404). Live replacements, verified against DataCite on Dec 29, 2026:
+
+| Artifact this DOI describes | DOI | DataCite title |
+| --- | --- | --- |
+| This repository (HHI_GOV_01 execution-time governance) | [10.5281/zenodo.20513185](https://doi.org/10.5281/zenodo.20513185) | Execution-Time Governance Audit Proof |
+| Upstream terminology / standards library | [10.5281/zenodo.20044740](https://doi.org/10.5281/zenodo.20044740) | HHI Governance Glossary |
+| HHI Series Overview (terminology series; cited from AUTHORITY.md) | [10.5281/zenodo.18764662](https://doi.org/10.5281/zenodo.18764662) | Canonical Governance Terminology for Behavioral AI Systems (HHI Series Overview) |
+
+
 
 ## Enforcement Statement
 
@@ -260,8 +284,9 @@ Includes:
 
 ## GOVERNANCE STATUS (NON-BYPASSABLE)
 
+- Status: Sandbox tested only. Not certified. No clients yet.
 - Canonical Release: execution-time-governance-v1.0.0
-- DOI: https://doi.org/10.5281/zenodo.1876466
+- DOI: https://doi.org/10.5281/zenodo.20513185
 - Authority Chain: authority/AUTHORITY_CHAIN_TRACE.json
 - Checksum: authority/AUTHORITY_CHAIN_TRACE.sha256
 
